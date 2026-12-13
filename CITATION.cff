@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for two notes on second-order one-bit sigma-delta modulators: varying inputs, and tone inputs as nilsystems"
+authors:
+  - name: "Claude (Anthropic)"
+  - family-names: Liu
+    given-names: Jessica
+    affiliation: "The CUNY Graduate Center"
+date-released: 2026-12-13
+license: Apache-2.0
