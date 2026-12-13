@@ -2,7 +2,7 @@
 
 This repository holds the computations behind two mathematical notes:
 
-- **varying-inputs/**: *Greedy second-order sigma-delta modulation with varying inputs* (Jessica Liu, December 2026).
+- **varying-inputs/**: *Greedy second-order sigma-delta modulation with varying inputs* (Jessica Liu, December 2026), aiXiv:2612.04416, https://aixiv.online/abs/2612.04416.
 - **nilsystems/**: *Tone-driven sigma-delta converters are nilsystems from every start; chirp-driven ones are not*
   (Jessica Liu, December 2026).
 
