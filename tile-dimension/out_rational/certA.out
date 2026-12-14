@@ -1,0 +1,7 @@
+k=0 jobs=1 done=0 maxpieces=86 undone_span=(0.095, 0.105) t=0s
+k=100 jobs=12 done=0 maxpieces=236 undone_span=(0.095, 0.105) t=3s
+k=200 jobs=18 done=0 maxpieces=567 undone_span=(0.095, 0.105) t=20s
+k=300 jobs=87 done=0 maxpieces=424 undone_span=(0.095, 0.105) t=110s
+k=400 jobs=109 done=0 maxpieces=155 undone_span=(0.095, 0.105) t=203s
+k=500 jobs=95 done=0 maxpieces=81 undone_span=(0.095, 0.105) t=226s
+RESULT k= 600 intervals 96 failures 0 worst deviation 0.05 eps 9/100

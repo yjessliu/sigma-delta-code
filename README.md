@@ -1,10 +1,13 @@
-# Code for two notes on second-order one-bit sigma-delta modulators
+# Code for notes on second-order one-bit sigma-delta modulators and the tiles of piecewise affine lattice maps
 
-This repository holds the computations behind two mathematical notes:
+This repository holds the computations behind three mathematical notes:
 
 - **varying-inputs/**: *Greedy second-order sigma-delta modulation with varying inputs* (Jessica Liu, December 2026), aiXiv:2612.04416, https://aixiv.online/abs/2612.04416.
 - **nilsystems/**: *Tone-driven sigma-delta converters are nilsystems from every start; chirp-driven ones are not*
   (Jessica Liu, December 2026), aiXiv:2612.04419, https://aixiv.online/abs/2612.04419.
+- **tile-dimension/**: *How regular are invariant tiles of piecewise affine lattice maps? An answer to a question of
+  Güntürk and Thao* (Jessica Liu, December 2026; not yet posted). See `tile-dimension/README.md`; the folder
+  `tile-dimension/nonminimal/` holds the checks for the section beyond minimal components.
 
 Both notes study the second-order one-bit scheme in the state variables of the notes,
 

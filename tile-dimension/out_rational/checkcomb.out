@@ -1,0 +1,46 @@
+trial 0: t=0.000665 fixed_at=1535 certificate=True positions=10 mismatches=0 Lteeth(i=4)=45
+trial 1: t=0.002616 fixed_at=745 certificate=True positions=10 mismatches=0 Lteeth(i=4)=12
+trial 2: t=0.005332 fixed_at=622 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 3: t=-0.001824 fixed_at=873 certificate=True positions=10 mismatches=0 Lteeth(i=4)=17
+trial 4: t=0.004398 fixed_at=645 certificate=True positions=10 mismatches=0 Lteeth(i=4)=8
+trial 5: t=0.004214 fixed_at=645 certificate=True positions=10 mismatches=0 Lteeth(i=4)=8
+trial 6: t=0.003125 fixed_at=705 certificate=True positions=10 mismatches=0 Lteeth(i=4)=10
+trial 7: t=-0.005247 fixed_at=631 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 8: t=-0.003946 fixed_at=664 certificate=True positions=10 mismatches=0 Lteeth(i=4)=8
+trial 9: t=-0.003649 fixed_at=683 certificate=True positions=10 mismatches=0 Lteeth(i=4)=9
+trial 0: t=0.005265 fixed_at=622 certificate=True positions=10 mismatches=0 Lteeth(i=4)=7
+trial 1: t=0.003291 fixed_at=695 certificate=True positions=10 mismatches=0 Lteeth(i=4)=9
+trial 2: t=-0.005560 fixed_at=621 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 3: t=0.005387 fixed_at=622 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 4: t=0.004174 fixed_at=645 certificate=True positions=10 mismatches=0 Lteeth(i=4)=8
+trial 5: t=-0.004902 fixed_at=641 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 6: t=0.001715 fixed_at=932 certificate=True positions=10 mismatches=0 Lteeth(i=4)=18
+trial 7: t=-0.004798 fixed_at=641 certificate=True positions=10 mismatches=0 Lteeth(i=4)=7
+trial 0: t=0.003488 fixed_at=685 certificate=True positions=10 mismatches=0 Lteeth(i=4)=9
+trial 1: t=0.008273 fixed_at=585 certificate=True positions=10 mismatches=0 Lteeth(i=4)=4
+trial 2: t=-0.005501 fixed_at=621 certificate=True positions=10 mismatches=0 Lteeth(i=4)=6
+trial 3: t=0.001051 fixed_at=1145 certificate=True positions=10 mismatches=0 Lteeth(i=4)=29
+trial 4: t=0.000246 fixed_at=3325 certificate=True positions=10 mismatches=0 Lteeth(i=4)=123
+  L mismatch i= 9
+  H mismatch i= 9
+trial 5: t=-0.006306 fixed_at=603 certificate=True positions=10 mismatches=2 Lteeth(i=4)=5
+  L mismatch i= 7
+  H mismatch i= 7
+  L mismatch i= 8
+  H mismatch i= 8
+  L mismatch i= 9
+  H mismatch i= 9
+trial 6: t=-0.008765 fixed_at=591 certificate=True positions=10 mismatches=6 Lteeth(i=4)=4
+trial 7: t=0.002549 fixed_at=755 certificate=True positions=10 mismatches=0 Lteeth(i=4)=12
+trial 0: t=-0.002064 fixed_at=823 certificate=True positions=10 mismatches=0 Lteeth(i=4)=15
+  L mismatch i= 7
+  H mismatch i= 7
+  L mismatch i= 8
+  H mismatch i= 8
+  L mismatch i= 9
+  H mismatch i= 9
+trial 1: t=-0.008837 fixed_at=591 certificate=True positions=10 mismatches=6 Lteeth(i=4)=4
+trial 2: t=0.001005 fixed_at=1175 certificate=True positions=10 mismatches=0 Lteeth(i=4)=31
+trial 3: t=0.004974 fixed_at=625 certificate=True positions=10 mismatches=0 Lteeth(i=4)=7
+trial 4: t=0.006879 fixed_at=605 certificate=True positions=10 mismatches=0 Lteeth(i=4)=5
+trial 5: t=0.000529 fixed_at=1805 certificate=True positions=10 mismatches=0 Lteeth(i=4)=57

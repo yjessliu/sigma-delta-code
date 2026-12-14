@@ -1,0 +1,19 @@
+CHUNK [21/200,11/100] FIXED k=624 subintervals=15 maxpieces=153 time=48s
+CHUNK [11/100,23/200] FIXED k=574 subintervals=7 maxpieces=93 time=37s
+CHUNK [23/200,3/25] FIXED k=547 subintervals=3 maxpieces=53 time=41s
+CHUNK [3/25,1/8] FIXED k=547 subintervals=3 maxpieces=53 time=35s
+CHUNK [1/8,13/100] FIXED k=537 subintervals=1 maxpieces=31 time=43s
+CHUNK [13/100,27/200] FIXED k=518 subintervals=1 maxpieces=31 time=34s
+CHUNK [27/200,7/50] FIXED k=521 subintervals=3 maxpieces=33 time=36s
+CHUNK [7/50,29/200] FIXED k=508 subintervals=1 maxpieces=33 time=39s
+CHUNK [29/200,3/20] FIXED k=500 subintervals=1 maxpieces=33 time=36s
+CHUNK [3/20,31/200] FIXED k=500 subintervals=1 maxpieces=33 time=37s
+CHUNK [31/200,4/25] FIXED k=474 subintervals=1 maxpieces=33 time=38s
+CHUNK [4/25,33/200] FIXED k=483 subintervals=1 maxpieces=33 time=36s
+CHUNK [33/200,17/100] FIXED k=492 subintervals=3 maxpieces=73 time=52s
+CHUNK [17/100,7/40] FIXED k=492 subintervals=2 maxpieces=73 time=61s
+CHUNK [7/40,9/50] FIXED k=512 subintervals=3 maxpieces=73 time=60s
+CHUNK [9/50,37/200] FIXED k=560 subintervals=1 maxpieces=11 time=53s
+CHUNK [37/200,19/100] FIXED k=570 subintervals=1 maxpieces=11 time=49s
+CHUNK [19/100,39/200] FIXED k=583 subintervals=1 maxpieces=11 time=53s
+DONE total subintervals 49

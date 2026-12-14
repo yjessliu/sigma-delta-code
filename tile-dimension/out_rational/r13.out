@@ -1,0 +1,5 @@
+RESULT zero samples ok 7 mismatch 0
+RESULT 9/100 19/200 subintervals 12 samples ok 37 mismatch 0
+RESULT 21/200 11/100 subintervals 15 samples ok 40 mismatch 0
+RESULT 3/20 31/200 subintervals 1 samples ok 5 mismatch 0
+RESULT 1/200 1/100 subintervals 1 samples ok 5 mismatch 0
